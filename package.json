@@ -4,7 +4,7 @@
   "description": "Generates quotes randomly",
   "main": "index.js",
   "scripts": {
-    "start": "live-server"
+    "start": "node init && live-server"
   },
   "repository": {
     "type": "git",
